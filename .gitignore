@@ -1,0 +1,12 @@
+# Release artifacts are uploaded to GitHub Releases, not committed here.
+*.exe
+*.exe.blockmap
+*.yml
+*.yaml
+*.zip
+*.7z
+
+# Local scratch output.
+release/
+dist/
+tmp/
